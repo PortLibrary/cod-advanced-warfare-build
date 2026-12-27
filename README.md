@@ -2,7 +2,7 @@
 
 Build **Call of Duty: Advanced Warfare** (Xbox 360, 2014) as a native iOS app from your own discs. GitHub supplies the Mac, so you can start the build from a phone. No emulator and no JIT. This port covers the campaign only.
 
-**[Open the phone build guide](https://ibuhs.github.io/xbox360-ipa/#CODAdvancedWarfareiOS)** · [Create a private copy](https://github.com/ibuhs/xbox360-ipa/generate)
+**[Open the phone build guide](https://ibuhs.github.io/xbox360-ipa/#CODAdvancedWarfareiOS)** · [Create a private copy](https://github.com/ibuhs/xbox360-ipa/generate) · [Advanced Warfare on PortLibrary](https://portlibrary.com/port/call-of-duty-advanced-warfare-ios/)
 
 The port is the work of [ibuhs](https://github.com/ibuhs/CODAdvancedWarfareiOS). This repository is the [xbox360-ipa](https://github.com/ibuhs/xbox360-ipa) builder with Call of Duty: Advanced Warfare already selected. The game files have to come from discs you own.
 
