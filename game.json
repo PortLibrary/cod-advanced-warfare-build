@@ -1,0 +1,13 @@
+{
+  "repo": "CODAdvancedWarfareiOS",
+  "revision": "de558654dc1b14c865ec05c375356bc74a58a88f",
+  "title": "Call of Duty: Advanced Warfare",
+  "disc": "1",
+  "media": "4FA17C64",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "a8b1e99c27d6d03a0b0700e6eada1e7d24ee4b194e3c9fa844f16c25f8376a73"
+    }
+  ]
+}
